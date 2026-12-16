@@ -56,7 +56,7 @@ Los gráficos (histograma, boxplot por tipo de cliente y barras por plazo) está
 
 ## Herramienta interactiva
 
-`comparador.html` es un comparador de préstamos hecho con los datos limpios. Descargalo y abrilo en el navegador. Ingresás el monto, el plazo, la edad y el tipo de trabajo, y te muestra la oferta más barata de cada entidad, la cuota mensual (sistema francés) y dónde queda esa oferta respecto del mercado.
+`comparador.html` es un comparador de préstamos hecho con los datos limpios. **[Probalo online](https://tomasmerello21-code.github.io/prestamos-bcra-argentina/comparador.html).** Ingresás el monto, el plazo, la edad y el tipo de trabajo, y te muestra la oferta más barata de cada entidad, la cuota mensual (sistema francés) y dónde queda esa oferta respecto del mercado.
 
 ## Limitaciones
 
