@@ -56,7 +56,7 @@ Charts (histogram, boxplot by client type, bars by term) are in the notebook and
 
 ## Interactive tool
 
-`comparador.html` is a loan comparator built with the cleaned data. Download it and open it in a browser. You enter the amount, term, age and job type, and it shows the cheapest offer per lender, the monthly payment (French amortization system) and where that offer sits in the market.
+`comparador.html` is a loan comparator built with the cleaned data. **[Try it online](https://tomasmerello21-code.github.io/prestamos-bcra-argentina/comparador.html).** You enter the amount, term, age and job type, and it shows the cheapest offer per lender, the monthly payment (French amortization system) and where that offer sits in the market.
 
 ## Limitations
 
